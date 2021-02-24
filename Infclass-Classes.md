@@ -29,7 +29,10 @@
 ### Hero
 ### Engineer
 ### Soldier
+
 ### Ninja
+- Ninja gains 4 HP when killing the target ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/5b0efd9ddb0a576366dcfc47d271249822ba1c7a/src/game/server/gamemodes/mod.cpp#L933))
+
 ### Sniper
 ### Scientist
 ### Biologist
