@@ -6,6 +6,7 @@ This page contains the classes specification. It is different from a help page b
   - [Medic](#Medic)
   - [Hero](#Hero)
   - [Engineer](#engineer)
+  - [Electrician](#electrician)
   - [Soldier](#soldier)
   - [Ninja](#ninja)
   - [Sniper](#sniper)
@@ -30,6 +31,31 @@ This page contains the classes specification. It is different from a help page b
 ### Medic
 ### Hero
 ### Engineer
+### Electrician
+
+#### Hammer
+Hammer creates a High Voltage Box. Using hammer with an active High Voltage Box makes a Discharge.
+
+#### Gun
+Gun is the default gun.
+
+#### Shotgun
+Shotgun is replaced with a chaining laser.
+
+The laser base damage is `inf_chaining_laser_base_damage = 5`. After hitting the main target, the laser bounces up to `inf_chaining_laser_bounce_max_distance = 320` units from the center of the target to another nearest target. The damage reduced by 1 with each target hit (thus the max number of hit targets equals to the base damage).
+
+The laser deals twice more damage to electrically shocked targets.
+
+#### Laser rifle
+The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length = `inf_voltage_box_link_length = 640` adjusted by a threshold value `16`. In other words, the default effective distance is `640-16=624`.
+Hitting an infected that's out of box's range makes no effect.
+
+There are information messages:
+1. The laser is selected without an active High Voltage Box
+2. The laser hit a target out of the box range
+
+#### High Voltage Box
+
 ### Soldier
 
 ### Ninja
