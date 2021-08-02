@@ -47,7 +47,7 @@ The laser base damage is `inf_chaining_laser_base_damage = 5`. After hitting the
 The laser deals twice more damage to electrically shocked targets.
 
 #### Laser rifle
-The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length = `inf_voltage_box_link_length = 640` adjusted by a threshold value `16`. In other words, the default effective distance is `640-16=624`.
+The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length `inf_voltage_box_link_length = 640` adjusted by a threshold value `16`. In other words, the default effective distance is `640-16=624`.
 Hitting an infected that's out of box's range makes no effect.
 
 There are information messages:
