@@ -1,3 +1,5 @@
+This page contains the classes specification. It is different from a help page but can be used to get some extra information.
+
 ## Table of Content
 - [Humans](#Humans)
   - [Mercenary](#Mercenary)
