@@ -62,6 +62,9 @@ There are information messages:
 - Ninja gains 4 HP when killing the target ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/5b0efd9ddb0a576366dcfc47d271249822ba1c7a/src/game/server/gamemodes/mod.cpp#L933))
 
 ### Sniper
+- Base laser damage: random(10, 13)
+- Locked position laser damage: 30
+
 ### Scientist
 - After [6 kills](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L153) a scientist get [a chance](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L154) to create a white hole ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/game/server/entities/character.cpp#L1471))
 
