@@ -42,19 +42,45 @@ Gun is the default gun.
 #### Shotgun
 Shotgun is replaced with a chaining laser.
 
-The laser base damage is `inf_chaining_laser_base_damage = 5`. After hitting the main target, the laser bounces up to `inf_chaining_laser_bounce_max_distance = 320` units from the center of the target to another nearest target. The damage reduced by 1 with each target hit (thus the max number of hit targets equals to the base damage).
+The laser base damage is `inf_chaining_laser_base_damage = 5`. After hitting the main target, the laser bounces up to `inf_chaining_laser_bounce_max_distance = 320` units from the center of the target to another nearest target that was not hit by this laser shot. The damage reduced by 1 with each target hit (thus the max number of hit targets equals to the base damage).
 
 The laser deals twice more damage to electrically shocked targets.
 
-#### Laser rifle
-The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length `inf_voltage_box_link_length = 640` adjusted by a threshold value `16`. In other words, the default effective distance is `640-16=624`.
-Hitting an infected that's out of box's range makes no effect.
+The laser deals the damage to all targets immediately in one game tick.
+
+#### Laser Rifle
+The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length `inf_voltage_box_range = 800` adjusted by a threshold value `16`. In other words, the default effective distance is `800-16=784`. The threshold is needed to avoid instant damage on linking.
+
+Hitting an infected that's out of box's range makes no effects.
 
 There are information messages:
 1. The laser is selected without an active High Voltage Box
 2. The laser hit a target out of the box range
 
 #### High Voltage Box
+
+The High Voltage Box is a non-automatic trap for infected. A newly placed Box has `inf_voltage_box_charges = 2` charges. A charged Box is always linked against the owner and may be linked against some infected using the linking laser.
+
+A Box discharge can be triggered in a different ways:
+
+1. The Owner can use Hammer to manually trigger a *Normal* discharge of the Box.
+2. A linked character (infected) can be killed or died on its own, triggering a *Free* discharge of the linked Box.
+3. A linked character (infected or the Owner) can be positioned out of the Box range (`inf_voltage_box_range = 800`). Linked infected characters causing a *Normal* discharge but the Owner triggers a *Final* discharge.
+
+The discharge types are different only in terms of the taken charges:
+
+- *Normal* discharge takes one charge,
+- *Free* discharge does not take any charge,
+- and the *Final* discharge removes all charges.
+
+The Box `base_damage = 10` and its own `inner_radius = 2 * 32`. In a case of the discharge, the Box deals `base_damage * links_number` damage to all infected in the `inner_radius`.
+The discharge triggers an electric explosion effect with the same radius (`2` tiles).
+
+In the same case of the discharge, the box also deals `base_damage * crossed_links` damage to each enemy outside of the `inner_radius`. The `crossed_links` number is specific for every target. The target considered as crossing a link if it is closer than `link_width = 16` from the link.
+Each hit out of the `inner_radius` triggers a small electric explosion visual effect.
+
+All hit targets also become "electrically shocked" for `1` second.
+The "shock" effect does the same as freeze (stun) but it needs to be a separate effect to keep the freeze as is (and continue to properly calculate the freezer (e.g. Ninja) rewards).
 
 ### Soldier
 
