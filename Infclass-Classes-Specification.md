@@ -48,7 +48,7 @@ The laser deals twice more damage to electrically shocked targets.
 
 The laser deals the damage to all targets immediately in one game tick.
 
-Weapon ammo parameters:
+Weapon parameters:
 - Fire delay: `500` ms
 - Ammo regeneration interval: `7000` ms
 - Max ammo: `10`
@@ -62,7 +62,7 @@ There are information messages:
 1. The laser is selected without an active High Voltage Box
 2. The laser hit a target out of the box range
 
-Weapon ammo parameters:
+Weapon parameters:
 - Fire delay: `250` ms (the same as Looper laser)
 - Ammo regeneration interval: `6000` ms
 - Max ammo: `10`
