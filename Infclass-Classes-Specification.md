@@ -74,7 +74,7 @@ The discharge types are different only in terms of the taken charges:
 - and the *Final* discharge removes all charges.
 
 The Box `base_damage = 10` and its own `inner_radius = 2 * 32`. In a case of the discharge, the Box deals `base_damage * links_number` damage to all infected in the `inner_radius`.
-The discharge triggers an electric explosion effect with the same radius (`2` tiles).
+The discharge always triggers an electric explosion effect with the same radius (`2` tiles) at the Box position to visualize the inner damage radius.
 
 In the same case of the discharge, the box also deals `base_damage * crossed_links` damage to each enemy outside of the `inner_radius`. The `crossed_links` number is specific for every target. The target considered as crossing a link if it is closer than `link_width = 16` from the link.
 Each hit out of the `inner_radius` triggers a small electric explosion visual effect.
