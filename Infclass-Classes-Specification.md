@@ -48,6 +48,11 @@ The laser deals twice more damage to electrically shocked targets.
 
 The laser deals the damage to all targets immediately in one game tick.
 
+Weapon ammo parameters:
+- Fire delay: `500` ms
+- Ammo regeneration interval: `7000` ms
+- Max ammo: `10`
+
 #### Laser Rifle
 The laser is a linking laser. It doesn't deal any damage. Instead it creates a link between the hit infected and the box. The max distance between the laser target and the box is the max link length `inf_voltage_box_range = 800` adjusted by a threshold value `16`. In other words, the default effective distance is `800-16=784`. The threshold is needed to avoid instant damage on linking.
 
@@ -56,6 +61,11 @@ Hitting an infected that's out of box's range makes no effects.
 There are information messages:
 1. The laser is selected without an active High Voltage Box
 2. The laser hit a target out of the box range
+
+Weapon ammo parameters:
+- Fire delay: `250` ms (the same as Looper laser)
+- Ammo regeneration interval: `6000` ms
+- Max ammo: `10`
 
 #### High Voltage Box
 
