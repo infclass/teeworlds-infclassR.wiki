@@ -26,7 +26,7 @@ This page contains the classes specification. It is different from a help page b
   - [Witch](#witch)
   - [Undead](#undead)
 
-## Humans
+# Humans
 ### Mercenary
 ### Medic
 ### Hero
@@ -47,7 +47,7 @@ This page contains the classes specification. It is different from a help page b
 ### Biologist
 ### Looper
 
-## Zombies
+# Zombies
 ### Smoker
 ### Boomer
 ### Hunter
@@ -60,7 +60,7 @@ This page contains the classes specification. It is different from a help page b
 ### Witch
 ### Undead
 
-## Proposed classes
+# Proposed classes
 
 ### Electrician
 
