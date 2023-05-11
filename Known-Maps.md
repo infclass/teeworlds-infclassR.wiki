@@ -16,7 +16,7 @@ Maps known to exist somewhere
 * Thelaststand by Keksmonster
 * Shit by Oblique
 * Junglecanyon by Youneedlife
-* Mallinalli by Kudonix
+* Malinalli by Kudonix
 * K9f_small by Fluffytee
 * Forest by Omesurion
 * Beach, Cathedral, Zoocatch, Desertufo, Headquarter, Alien, Mario2night, Storehouse by unknown
