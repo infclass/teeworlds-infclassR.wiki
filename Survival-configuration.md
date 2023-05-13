@@ -1,0 +1,72 @@
+## Survival configuration
+
+### Config variables
+
+| Variable | Description | Default |
+| -------- | ----------- | ------- |
+|`inf_bot_lives`|Defines the default bot lives for kill-based survival rounds|`0`|
+|`inf_survival_infected_spawning_delay`|Defines the default interval between death and new spawn for the infected|`7`|
+
+### Commands
+
+- [`survival_clear_conf`](#survival_clear_conf)
+- [`survival_add_wave`](#survival_add_wave)
+- [`survival_conf_wave`](#survival_conf_wave)
+
+### survival_clear_conf
+
+Syntax: `survival_clear_conf` (no arguments).
+
+Resets the current survival configuration
+
+### survival_add_wave
+
+Syntax: `survival_add_wave i[wave] ?s[name]`.
+
+Adds a new wave under optional name [name]. Use an incremental natural number for the [wave].
+
+Example: `survival_add_wave 1 "The First Wave"`
+
+### survival_conf_wave
+
+Syntax: `survival_conf_wave i[wave] s[action] s[class] ?s[spawn=<>s] ?s[lives=<>] ?s[hp=<>] ?s[respawn=<>s] ?s[drop_level=<>] ?s[tweaks=<>]`.
+
+Configures wave [wave]. The only action available for now is `add`.
+
+Arguments:
+- `[class]` (mandatory). Valid values:
+  - `random`
+  - `smoker`
+  - `boomer`
+  - `hunter`
+  - `bat`
+  - `ghost`
+  - `spider`
+  - `ghoul`
+  - `slug`
+  - `voodoo`
+  - `witch`
+  - `undead`
+  - `tank`
+- `[spawn=<>s]` (optional). Valid values:
+  - `asap`
+  - any integer in range from 1 to 999 with suffix `s`
+- `[lives=<>]` (optional). Valid values:
+  - any integer in range from 1 to 999
+- `[hp=<>]` (optional). Valid values:
+  - any integer in range from 1 to 9999
+- `[respawn=<>s]` rate (optional). Valid values:
+  - positive floating point number in range from 1 to 100 with suffix `s`
+  Example: `respawn=2.5s`
+- `[drop_level=<>] (optional). Makes the bot dropping an upgrade with level `drop_level` at max. Valid values:
+  - integer in range from 1 to 99 (though only first few levels implemented)
+- `[tweaks=<>]` (optional). Valid values:
+  - `no-hook`
+  - `weak-hook`
+  - `strong-hook`
+
+Examples:
+- `survival_conf_wave 1 add bat spawn=30s lives=1 drop_level=1 hp=240 tweaks=weak-hook`
+- `survival_conf_wave 3 add slug spawn=asap`
+- `survival_conf_wave 3 add ghost spawn=20s lives=6 respawn=0.5s hp=2`
+- `survival_conf_wave 5 add ghoul spawn=20s respawn=5s hp=60 lives=2 drop_level=2`
