@@ -40,8 +40,7 @@
 ### Level 1
 - Flash grenade radius increased (from 8 to 10)
 
-25% bigger radius gives 50% bigger area.
-
+25% bigger radius gives 50% bigger area:
 - R=8, S=201 tiles
 - R=10, S=314 tiles
 
