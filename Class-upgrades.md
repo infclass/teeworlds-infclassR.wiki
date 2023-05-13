@@ -70,10 +70,7 @@ It lets a ninja to e.g. slash forth and back in about 0.3s.
 - The laser rifle reload and ammo regeneration speed increased by 30%
 
 ### Level 2
-- The teleport gun does not hurt you anymore
-
-### Level 3
-- From now on, you can place an extra mine
+- The teleport gun does not hurt the scientist anymore
 
 ## Biologist
 
