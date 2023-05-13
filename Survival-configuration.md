@@ -58,6 +58,8 @@ Arguments:
 - `[respawn=<>s]` rate (optional). Valid values:
   - positive floating point number in range from 1 to 100 with suffix `s`
 
+  If the argument is not given then the default rate `inf_survival_infected_spawning_delay` will be used instead.
+
   Example: `respawn=2.5s`
 - `[drop_level=<>] (optional). Makes the bot dropping an upgrade with level `drop_level` at max. Valid values:
   - integer in range from 1 to 99 (though only first few levels implemented)
