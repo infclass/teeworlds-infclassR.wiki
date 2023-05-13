@@ -62,7 +62,7 @@ Arguments:
 - `[drop_level=<>] (optional). Makes the bot dropping an upgrade with level `drop_level` at max. Valid values:
   - integer in range from 1 to 99 (though only first few levels implemented)
   
-  "drop with level X" means a pickup with an upgrade for each alive human player with less upgrade level.
+  "drop with level X" means a pickup with an upgrade for each alive human player with lower class upgrade level.
 
   If the level is already taken by the player or there is an already spawned pickup for that player, then the new pickup won't appear.
 
