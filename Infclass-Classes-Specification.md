@@ -33,6 +33,9 @@ This page contains the classes specification. It is different from a help page b
 ### Engineer
 
 ### Soldier
+- A soldier places three bombs at time (each 'fire' triggers one bomb)
+- One bomb creates three explosions which damage depends on the charges and distance; a character can be hit from the three explosions and get up to `6 + 6*6 + 6*12 = 114` points of damage.
+- The bomb explosion shape depends on the soldier position!
 
 ### Ninja
 - Ninja gains 4 HP when killing the target ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/5b0efd9ddb0a576366dcfc47d271249822ba1c7a/src/game/server/gamemodes/mod.cpp#L933))
@@ -43,8 +46,11 @@ This page contains the classes specification. It is different from a help page b
 
 ### Scientist
 - After [6 kills](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L153) a scientist get [a chance](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L154) to create a white hole ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/game/server/entities/character.cpp#L1471))
+- Mine damage depends on the time and distance and vary in range from `5` to `20`)
 
 ### Biologist
+- The mine makes 'laser explosion' which emits 15 lasers with `10` damage, so the total max damage is `150`.
+
 ### Looper
 
 # Zombies
