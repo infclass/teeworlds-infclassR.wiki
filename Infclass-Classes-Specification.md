@@ -45,7 +45,7 @@ This page contains the classes specification. It is different from a help page b
 - Locked position laser damage: 30
 
 ### Scientist
-- After [6 kills](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L153) a scientist get [a chance](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L154) to create a white hole ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/game/server/entities/character.cpp#L1471))
+- After [15 kills](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L153) a scientist [gets](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L154) a white hole ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/game/server/entities/character.cpp#L1471))
 - Mine damage depends on the time and distance and vary in range from `5` to `20`)
 
 ### Biologist
