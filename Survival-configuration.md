@@ -71,7 +71,7 @@ Arguments:
 - `[tweaks=<>]` (optional). Valid values:
   - `no-hook`
   - `weak-hook`
-  - `strong-hook`
+  - `strong-hook` (use the full duration of hook)
 
 Examples:
 - `survival_conf_wave 1 add bat spawn=30s lives=1 drop_level=1 hp=240 tweaks=weak-hook`
