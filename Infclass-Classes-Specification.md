@@ -30,6 +30,9 @@ This page contains the classes specification. It is different from a help page b
 ### Mercenary
 ### Medic
 ### Hero
+
+Infected damage replaced with non-infected damage dealing [12 damage points](https://github.com/infclass/teeworlds-infclassR/blob/1a16492ac5bc5ad04fce44962d199b62c79c0838/src/game/server/infclass/classes/humans/human.cpp#L475-L480).
+
 ### Engineer
 
 ### Soldier
