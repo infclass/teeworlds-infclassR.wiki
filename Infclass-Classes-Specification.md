@@ -50,6 +50,7 @@ This page contains the classes specification. It is different from a help page b
 ### Scientist
 - After [15 kills](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L153) a scientist [gets](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/engine/shared/config_variables.h#L154) a white hole ([source](https://github.com/InfectionDust/teeworlds-infclassR/blob/a0b530e700a0e61969fbdcef6b72102c2eb1e5b7/src/game/server/entities/character.cpp#L1471))
 - Mine damage depends on the time and distance and vary in range from `5` to `20`)
+- The teleport range limit is `500` ((code)[https://github.com/infclass/teeworlds-infclassR/blob/1a16492ac5bc5ad04fce44962d199b62c79c0838/src/game/server/infclass/classes/humans/human.cpp#L2032])
 
 ### Biologist
 - The mine makes 'laser explosion' which emits 15 lasers with `10` damage, so the total max damage is `150`.
