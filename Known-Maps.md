@@ -1,6 +1,6 @@
 Maps known to exist somewhere
 
-* Warehouse, Newdust, Skull, Damascus, Bamboo, Eidalfitr, Provence by Necro
+* Warehouse, Newdust, Skull, Damascus, Bamboo, Eidalfitr, Provence by Necropotame
 * Lunaroutpost, Sewers, Twocaves, Hardcorepit, CTF5, Führerbunker by Satana
 * Desert, Skytemple, Towers, Castle, Hell, Darkcaves, Tower, Provencenight, Damascus2 by Angel624
 * Backwaters, Altepetl by Socialdarwinist
@@ -22,3 +22,8 @@ Maps known to exist somewhere
 * Beach, Cathedral, Zoocatch, Desertufo, Headquarter, Alien, Mario2night, Storehouse by unknown
 * Floatingislands by LibreTee
 * Island, Utopia by yours
+
+### infc_eidalfitr
+
+Necropotame ([message](https://www.teeworlds.com/forum/viewtopic.php?pid=118546#p118546)):
+> To celebrate the Eid Al-Fitr, I've made this map, with a Middle East Food theme: mountains of maamoul, knafeh, burbol and barazek
