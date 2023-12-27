@@ -115,7 +115,7 @@
 - The shotgun now fires more bullets per shot (from 3 to 5)
 
 ### Level 2
-- The mines now have more charges (8 to 12; in normal games the mine has 15 charges)
+- The mines now have more charges (8 to 12; in normal games the mine has 12 charges)
 
 ### Level 3
 - The hammer now covers teammates and makes them hidden from the infected for 10 seconds
