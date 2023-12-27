@@ -102,7 +102,7 @@
 - The teleport gun does not hurt the scientist anymore
 
 ### Level 3
-- The teleport gun places *in* and *out* portals for 5 seconds which works once per character.
+- The teleport gun places *in* and *out* portals for 5 seconds which works once per character (only for Humans). After 5 seconds the portals explode (like sci mine).
 
 ## Biologist
 
