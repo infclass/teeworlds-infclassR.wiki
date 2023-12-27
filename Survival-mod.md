@@ -15,7 +15,3 @@ Implemented:
 Planned:
 - [ ] All flags should be spawned at once (probably we'd have to thin them out). Flag should disappear for a long while (5 minutes) on taken.
 Probably we'd need to limit the Hero benefit from the "free" flags or maybe the hero won't be able to take flags which won't benefit the team. Maybe we'd better to share the flags and their effect among all heroes, and give +5 hp +5 armor to all heroes on hero flag taken.
-
-## AI
-
-- [ ] AI should be able to jump in the backward direction (WIP)
