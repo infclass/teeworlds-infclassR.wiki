@@ -30,6 +30,6 @@ Necropotame ([message](https://www.teeworlds.com/forum/viewtopic.php?pid=118546#
 
 
 ## Winter theme
-- infc_headquarter_winter by Pointer
-- infc_skull_winter by Serebro and Kaffeine
-- infc_warehouse_winter by Serebro and Kaffeine
+- `infc_headquarter_winter` by Pointer
+- `infc_skull_winter` by Serebro and Kaffeine
+- `infc_warehouse_winter` by Serebro and Kaffeine
