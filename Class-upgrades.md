@@ -15,7 +15,7 @@
 - Mercenary bombs do not damage the owner anymore
 
 ### Level 2
-- In air gun ammo regeneration now works for 12 seconds (3x longer)
+- In air gun ammo regeneration now works for 12 seconds (it works only for 4 seconds normally)
 - Mercenary grenades explodes automatically on contact
 
 ### Level 3
