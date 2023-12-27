@@ -15,15 +15,24 @@
 - Mercenary bombs do not damage the owner anymore
 
 ### Level 2
+- In air gun ammo regeneration now works for 12 seconds (3x longer)
 - Mercenary grenades explodes automatically on contact
+
+### Level 3
+- The bombs maximum charge increased to 150%
+- And also the gun ammo regeneration speed increased by 25%
 
 ## Medic
 
 ### Level 1
 - The shotgun spread and bullets number increased (from 7 to 11)
+- The pistol ammo regeneration speed increased by 50%
 
 ### Level 2
 - The shotgun ammo regeneration speed increased by 33%
+
+### Level 3
+- The healing grenade launcher replaced with new Medi Hose
 
 ## Hero
 
@@ -35,25 +44,33 @@
 ### Level 2
 - All weapons reload and ammo regeneration speed increased by 20%
 
+### Level 3
+- An armor upgrade: "Full armor" now means 20 hit points (so the total HP is 30)
+
 ## Ninja
 
 ### Level 1
-- Flash grenade radius increased (from 8 to 10)
-
-25% bigger radius gives 50% bigger area:
-- R=8, S=201 tiles
-- R=10, S=314 tiles
+- Ninja slash releases the hooks
 
 ### Level 2
+- Flash grenade area increased to 150% (the effective radius changed from 8 to 10)
+
+> [!NOTE]
+> 25% bigger radius gives 50% bigger area:
+> - R=8, S=201 tiles
+> - R=10, S=314 tiles
+
+### Level 3
 - Allows to do two slashes in a combo!
 
-If this ninja attack happens after ReloadInterval * 2, then this reload 'll take only 0.2s.
-
-Default reload interval is 0.8 sec.
-
-IOW, if the previous "reduced" reload happened 1.6+s ago then this reload 'll take only 0.2s.
-
-It lets a ninja to e.g. slash forth and back in about 0.3s.
+> [!NOTE]
+> If this ninja attack happens after ReloadInterval * 2, then this reload 'll take only 0.2s.
+> 
+> Default reload interval is 0.8 sec.
+> 
+> IOW, if the previous "reduced" reload happened 1.6+s ago then this reload 'll take only 0.2s.
+> 
+> It lets a ninja to e.g. slash forth and back in about 0.3s.
 
 ## Sniper
 
@@ -63,6 +80,10 @@ It lets a ninja to e.g. slash forth and back in about 0.3s.
 ### Level 2
 - The laser rifle range increased by 50%
 
+### Level 3
+- The laser now pierces the targets
+- The damage in locked position increased to 40 hit points (boost from normal 30 damage hit points)
+
 ## Scientist
 
 ### Level 1
@@ -70,6 +91,9 @@ It lets a ninja to e.g. slash forth and back in about 0.3s.
 
 ### Level 2
 - The teleport gun does not hurt the scientist anymore
+
+### Level 3
+- The teleport gun places *in* and *out* portals for 5 seconds which works once per character.
 
 ## Biologist
 
@@ -79,6 +103,15 @@ It lets a ninja to e.g. slash forth and back in about 0.3s.
 ### Level 2
 - The mines now have more charges (8 to 12; in normal games the mine has 15 charges)
 
+### Level 3
+- The hammer now covers teammates and makes them hidden from the infected for 10 seconds
+
+> [!NOTE]
+> - The bio hammer hit starts 3 seconds 'hiding' interval.
+> - Any use of a weapon breaks the cover
+> - Any close contact with infected breaks the cover
+> - Hook of an Infected breaks the cover
+
 ## Looper
 
 ### Level 1
@@ -86,3 +119,6 @@ It lets a ninja to e.g. slash forth and back in about 0.3s.
 
 ### Level 2
 - The grenades regeneration speed increased by 50%
+
+### Level 3
+- The laser rifle now has shock-explosive ammo (the explosion applies 0.3 sec of slow motion effect and deals 3 damage to the targets in radius of 1.5 tiles).
