@@ -82,12 +82,12 @@
 
 ### Level 3
 - The laser now pierces the targets
-- The damage in locked position increased to 40 hit points (boost from normal 30 damage hit points)
+- The damage in locked position increased to `40` hit points (boost from normal 30 damage hit points)
 
 > [!NOTE]
 > The 'going-through' damage calculated like this: `DamageRemaining = (IncomingDamage - TotalHP) / 2`
 > E.g. if you hit three Bats (10HP) from a locked position, then:
-> 1. InitialDamage = 40
+> 1. InitialDamage = `40`
 > 2. DamageRemaining1 = `(40 - 10) / 2 = 15`
 > 3. DamageRemaining2 = `(15 - 10) / 2 = 2.5`
 > 
