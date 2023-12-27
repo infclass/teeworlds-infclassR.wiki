@@ -11,7 +11,7 @@ Maps known to exist somewhere
 * Plutolab, Spacelab by Nep
 * Spirulina, Bamboo2, Bamboo3, Olddust, Halfdust, Warehouse2 by Durakulun
 * Deathdealer, Blossomhill by Cellegen
-* Canyon by Ipoopi
+* Canyon, Kungur by Ipoopi
 * Cube by Stitch626
 * Thelaststand by Keksmonster
 * Shit by Oblique
@@ -27,3 +27,9 @@ Maps known to exist somewhere
 
 Necropotame ([message](https://www.teeworlds.com/forum/viewtopic.php?pid=118546#p118546)):
 > To celebrate the Eid Al-Fitr, I've made this map, with a Middle East Food theme: mountains of maamoul, knafeh, burbol and barazek
+
+
+## Winter theme
+- infc_headquarter_winter by Pointer
+- infc_skull_winter by Serebro and Kaffeine
+- infc_warehouse_winter by Serebro and Kaffeine
