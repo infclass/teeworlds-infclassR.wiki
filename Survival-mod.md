@@ -24,6 +24,16 @@
 - The WhiteHole is always enabled (regardless of the players number)
 - The WhiteHole lifespan is reduced to 15 seconds (and to 12 seconds in *hardmode*)
 
+## Hardmode
+There is a hardmode which is enabled for level10 and will be optionally enabled in survival games (those with custom maps and many waves).
+In hardmode:
+- White Hole lifespan is 12 seconds
+- Bots hook delay reduced by 0.5 sec (to about 0.5 sec in total)
+- Boomers explosion spreads slime
+- Humans objects are kept in game after the human died (so the objects still benefit the team)
+- Humans are not revived and can't join the game between rounds
+- Revived infected (bots-medics) are kept between rounds
+
 # Planned changes
 - [ ] All hero flags should be spawned at once (probably we'd have to thin them out). Flag should disappear for a long while (5 minutes) on taken.
 
