@@ -9,6 +9,11 @@
 
 ## Classes
 
+> [!IMPORTANT]
+> Engineer and Soldier classes are disabled ([Soldier](https://github.com/infclass/teeworlds-infclassR/wiki/Infclass-Classes-Specification#soldier) places 3 bombs with 114 damage per bomb, which is a no-go).
+
+Players can take up to 3 class-specific upgrades. See the list of upgrades [here](https://github.com/infclass/teeworlds-infclassR/wiki/Class-upgrades).
+
 ### Mercenary
 - Mercenary receives 1 laser ammo per kill (in normal mod the reward is 3 laser ammo per kill)
 
