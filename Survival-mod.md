@@ -10,8 +10,10 @@
 ## Classes
 
 > [!IMPORTANT]
-> [Soldier](https://github.com/infclass/teeworlds-infclassR/wiki/Infclass-Classes-Specification#soldier) class is disabled because Soldier places 3 bombs with 114 damage per bomb, which is a no-go
+> [Soldier](https://github.com/infclass/teeworlds-infclassR/wiki/Infclass-Classes-Specification#soldier) class is disabled because Soldier places 3 bombs with 114 damage per bomb, which is a no-go.
+>
 > Engineer class is disabled because 'instantly killing everyone' laser wall is also a no-go.
+>
 > The remaining 8 classes provides the wanted diversity and there is no plan to add new human classes to survival rounds/games.
 
 Players can take up to 3 class-specific upgrades. See the list of upgrades [here](https://github.com/infclass/teeworlds-infclassR/wiki/Class-upgrades).
