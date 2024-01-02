@@ -33,3 +33,10 @@ Necropotame ([message](https://www.teeworlds.com/forum/viewtopic.php?pid=118546#
 - `infc_headquarter_winter` by Pointer
 - `infc_skull_winter` by Serebro and Kaffeine
 - `infc_warehouse_winter` by Serebro and Kaffeine
+
+## Event maps
+
+### Hide and Seek
+
+- `Lemuria` by babel
+- `Old_City` by bun bun aka SollyBunny
