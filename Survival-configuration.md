@@ -73,7 +73,8 @@ Arguments:
   - `strong-hook` (use the full duration of hook)
   - `threat-aware` - enables detection of threats placed by humans
   - `can-flee` - makes the bot flee when a human comes closer than a certain distance (16 tiles for Spitter and 7 tiles for Witch)
-  The tweaks should be comma-separated.
+
+  The tweaks should be comma-separated. If no `hook` tweak given, then the bot hooks "normally" (so there are four levels of hook enablement: disabled, weak (150% delay, 75% max duration), normal, and strong (75% delay, 100% duration).
 
   Examples:
   - `tweaks=weak-hook`
