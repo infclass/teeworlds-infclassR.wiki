@@ -27,11 +27,14 @@ Players can take up to 3 class-specific upgrades. See the list of upgrades [here
 - Katana damage is set to 10 (the normal damage is `9`; damage 10 corresponds to one 'Sword strength' reward received)
 
 ### Hero
-- Hero flag cooldown is changed to 30 seconds
+- Hero flag cooldown is changed to 30 seconds (regardless of the players number)
 
 ### Scientist
 - The WhiteHole is always enabled (regardless of the players number)
 - The WhiteHole lifespan is reduced to 15 seconds (and to 12 seconds in *hardmode*)
+
+### Looper
+- The laser MaxAmmo reduced from 20 to 15
 
 ## Hardmode
 There is a hardmode which is enabled for level10 and will be optionally enabled in survival games (those with custom maps and many waves).
