@@ -48,6 +48,7 @@ Arguments:
   - `witch`
   - `undead`
   - `tank`
+  - `spitter`
 - `[spawn=<>s]` (optional). Valid values:
   - `asap`
   - any integer in range from 1 to 999 with suffix `s`
@@ -62,7 +63,7 @@ Arguments:
 
   Example: `respawn=2.5s`
 - `[drop_level=<>]` (optional). Makes the bot dropping an upgrade with level `drop_level` at max. Valid values:
-  - integer in range from 1 to 99 (though only first few levels implemented)
+  - integer in range from 1 to 99 (though only first three levels implemented at this moment)
   
   "drop with level X" means a pickup with an upgrade for each alive human player with lower class upgrade level.
 
