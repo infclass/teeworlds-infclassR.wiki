@@ -9,9 +9,30 @@
 
 ### Commands
 
+- [`survival_conf`](#survival_conf)
 - [`survival_clear_conf`](#survival_clear_conf)
 - [`survival_add_wave`](#survival_add_wave)
 - [`survival_conf_wave`](#survival_conf_wave)
+
+### survival_conf
+
+Syntax: `survival_conf s[option] ?i[value]`
+
+Options:
+- `max-players`. `0` for unlimited.
+- `hardmode`. `0` means OFF, `1` means `ON`. See [Survival-mod#hardmode](https://github.com/infclass/teeworlds-infclassR/wiki/Survival-mod#hardmode).
+
+Examples:
+- `survival_conf max-players 8`
+- `survival_conf hardmode 1`
+
+The command prints the current option value if a new value is not given.
+
+Example:
+```
+rcon> survival_conf max-players
+server: survival_conf 'max-players' value is 4
+```
 
 ### survival_clear_conf
 
