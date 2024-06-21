@@ -72,6 +72,8 @@ Arguments:
   - `no-hook`
   - `weak-hook`
   - `strong-hook` (use the full duration of hook)
+  - `threat-aware` - enables mines/bombs/traps detection
+  - `can-flee` - makes the bot flee when a human comes closer than a certain distance (depends on the class)
 
 Examples:
 - `survival_conf_wave 1 add bat spawn=30s lives=1 drop_level=1 hp=240 tweaks=weak-hook`
