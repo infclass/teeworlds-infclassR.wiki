@@ -67,12 +67,17 @@ Arguments:
   
   If the level is already taken by the player or there is an already spawned pickup for that player, then the new pickup won't appear.
 
-- `[tweaks=<>]` (optional). Valid values:
+- `[tweaks=<>]` (optional). Valid tweaks:
   - `no-hook`
   - `weak-hook`
   - `strong-hook` (use the full duration of hook)
   - `threat-aware` - enables detection of threats placed by humans
   - `can-flee` - makes the bot flee when a human comes closer than a certain distance (16 tiles for Spitter and 7 tiles for Witch)
+  The tweaks should be comma-separated.
+
+  Examples:
+  - `tweaks=weak-hook`
+  - `tweaks=threat-aware,can-flee`
 
 Examples:
 - `survival_conf_wave 1 add bat spawn=30s lives=1 drop_level=1 hp=240 tweaks=weak-hook`
