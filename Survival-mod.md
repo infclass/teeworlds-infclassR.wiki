@@ -2,7 +2,7 @@
 
 ## General
 - Infection damage is disabled. The infected can not turn a human into infected (only kill)
-- Infection zone deals `3` damage per `0.25` sec (instead of infection or kill)
+- Infection zone deals `3` damage per `0.25` sec (instead of instant infection/kill)
 - 'Call witch' feature is disabled
 - The infected can not heal each other with hammers
 - The Taxi feature is disabled
