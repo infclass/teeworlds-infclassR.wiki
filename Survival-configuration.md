@@ -65,16 +65,14 @@ Arguments:
 - `[drop_level=<>]` (optional). Makes the bot dropping an upgrade with level `drop_level` at max. Valid values:
   - integer in range from 1 to 99 (though only first three levels implemented at this moment)
   
-  "drop with level X" means a pickup with an upgrade for each alive human player with lower class upgrade level.
-
   If the level is already taken by the player or there is an already spawned pickup for that player, then the new pickup won't appear.
 
 - `[tweaks=<>]` (optional). Valid values:
   - `no-hook`
   - `weak-hook`
   - `strong-hook` (use the full duration of hook)
-  - `threat-aware` - enables mines/bombs/traps detection
-  - `can-flee` - makes the bot flee when a human comes closer than a certain distance (depends on the class)
+  - `threat-aware` - enables detection of threats placed by humans
+  - `can-flee` - makes the bot flee when a human comes closer than a certain distance (16 tiles for Spitter and 7 tiles for Witch)
 
 Examples:
 - `survival_conf_wave 1 add bat spawn=30s lives=1 drop_level=1 hp=240 tweaks=weak-hook`
