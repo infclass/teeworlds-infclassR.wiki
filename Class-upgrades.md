@@ -86,12 +86,12 @@
 
 > [!NOTE]
 > The 'going-through' damage calculated like this: `DamageRemaining = (IncomingDamage - TotalHP) / 2`
-> E.g. if you hit three Bats (10HP) from a locked position, then:
-> 1. InitialDamage = `40`
+> E.g. if you hit three Bats (10HP) from a locked position, then the first Bat takes full damage, the second takes an half of remaining, etc. In other words:
+> 1. InitialDamage = `40` (40 damage points 'applied' to the first bat)
 > 2. DamageRemaining1 = `(40 - 10) / 2 = 15`
 > 3. DamageRemaining2 = `(15 - 10) / 2 = 2.5`
 > 
-> Outcome: the first bat is killed, the second bat is killed, the third bat lost 2-3 HP (random with 50% chance).
+> Outcome: the first bat is killed, the second bat is killed, the third bat lost 2 or 3 HP (random with 50% chances).
 
 ## Scientist
 
@@ -105,9 +105,9 @@
 - The teleport gun places *in* and *out* portals for 5 seconds
 
 > [!NOTE]
-> - The portals work once per character
-> - The portals work only for Humans
-> - After 5 seconds the portals explode like scientist mines (with a similar damage)
+> - The portal works once per character
+> - The portal works only for Humans
+> - After 5 seconds the portals explode like scientist mines (with the same damage)
 
 ## Biologist
 
@@ -118,10 +118,10 @@
 - The mines now have more charges (8 to 12; in normal games the mine has 12 charges)
 
 ### Level 3
-- The hammer now covers teammates and makes them hidden from the infected for 10 seconds
+- The hammer now covers teammates and makes them hidden from the Infected for 10 seconds
 
 > [!NOTE]
-> - The bio hammer hit starts 3 seconds 'hiding' interval.
+> - The bio hammer hit starts 3 seconds 'fading'.
 > - Any use of a weapon breaks the cover
 > - Any close contact with infected breaks the cover
 > - Hook of an Infected breaks the cover
