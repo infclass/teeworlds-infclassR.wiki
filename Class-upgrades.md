@@ -121,7 +121,7 @@
 - The hammer now covers teammates and makes them hidden from the Infected for 10 seconds
 
 > [!NOTE]
-> - The bio hammer hit starts 3 seconds 'fading'.
+> - The bio hammer hit starts 3 seconds 'fading' of the hit teammate.
 > - Any use of a weapon breaks the cover
 > - Any close contact with infected breaks the cover
 > - Hook of an Infected breaks the cover
