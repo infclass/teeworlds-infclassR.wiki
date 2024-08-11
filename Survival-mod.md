@@ -21,6 +21,9 @@ Players can take up to 3 class-specific upgrades. See the list of upgrades [here
 ### Mercenary
 - Mercenary receives 1 laser ammo per kill (in normal mod the reward is 3 laser ammo per kill)
 
+### Medic
+- Shotgun force reduced from 10 to 6
+
 ### Ninja
 - Ninja receives 1 HP per kill with Katana
 - Ninja targets disabled
