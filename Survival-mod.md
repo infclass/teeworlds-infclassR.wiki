@@ -23,6 +23,7 @@ Players can take up to 3 class-specific upgrades. See the list of upgrades [here
 
 ### Medic
 - Shotgun force reduced from 10 to 6
+- Laser replaced with Tranquilizer rifle which puts infected to sleep for up to 7.5 seconds. The effect duration depends on the target max HP, and the limit is 1125 HP with duration 1.0 sec.
 
 ### Ninja
 - Ninja receives 1 HP per kill with Katana
@@ -47,7 +48,7 @@ In hardmode:
 - Boomers explosion spreads slime
 - Humans objects are kept in game after the human died (so the objects still benefit the team)
 - Humans are not revived and can't join the game between rounds
-- Revived infected (bots-medics) are kept between rounds
+- <s>Revived infected (bots-medics) are kept between rounds</s> (the revival laser is now replaced with tranquilizer rifle)
 
 # Planned changes
 - [ ] All hero flags should be spawned at once (probably we'd have to thin them out). Flag should disappear for a long while (5 minutes) on taken.
