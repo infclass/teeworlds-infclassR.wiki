@@ -60,6 +60,16 @@ This page contains the classes specification. It is different from a help page b
 # Zombies
 ### Smoker
 ### Boomer
+
+Explosion
+
+|Parameter|Value|
+|--|--|
+|Damage|14|
+|Force|52|
+|Inner radius|60|
+|Outer radius|80.5|
+
 ### Hunter
 ### Bat
 ### Ghost
