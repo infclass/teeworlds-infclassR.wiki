@@ -22,8 +22,9 @@ Players can take up to 3 class-specific upgrades. See the list of upgrades [here
 - Mercenary receives 1 laser ammo per kill (in normal mod the reward is 3 laser ammo per kill)
 
 ### Medic
-- Shotgun force reduced from 10 to 6
-- Laser replaced with Tranquilizer rifle which puts infected to sleep for up to 7.5 seconds. The effect duration depends on the target max HP, and the limit is 1125 HP with duration 1.0 sec.
+- <s>Shotgun force reduced from 10 to 6</s> (the change applied to the normal game as well, so this is not survival specific anymore)
+- <s>Laser replaced with Tranquilizer rifle which puts infected to sleep for up to 4.0 seconds.</s> (the change applied to the normal game)
+- Tranquilizer shot doze changed from 4.0 to 7.5 for survival games. The effect duration depends on the target max HP, and the limit is 1125 HP with duration 1.0 sec.
 
 ### Ninja
 - Ninja receives 1 HP per kill with Katana
