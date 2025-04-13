@@ -6,6 +6,7 @@
 - 'Call witch' feature is disabled
 - The infected can not heal each other with hammers
 - The Taxi feature is disabled
+- In the end of each round the survived players receive 10/8/6/4/2/2 overall HP (depending on the difficulty)
 
 ## Classes
 
