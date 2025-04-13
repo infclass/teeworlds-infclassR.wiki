@@ -12,7 +12,8 @@
 ## Mercenary
 
 ### Level 1
-- Mercenary bombs do not damage the owner anymore
+- Mercenary bombs self damage reduced to 33%
+- Mercenary bombs charges 50% faster
 
 ### Level 2
 - In air gun ammo regeneration now works for 12 seconds (it works only for 4 seconds normally)
@@ -118,6 +119,9 @@
 - The mines now have more charges (8 to 12; in normal games the mine has 12 charges)
 
 ### Level 3
+- The biologist gets bio grenade launcher which explodes like the bio mine on contact (creates 12 lasers with 10 damage points per laser)
+
+### Level 4
 - The hammer now covers teammates and makes them hidden from the Infected for 10 seconds
 
 > [!NOTE]
